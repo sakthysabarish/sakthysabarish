@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Sakthy Sabarish S - Software Engineer and Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="60" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="64" y1="0" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="720" y1="70" x2="1136" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientTransform="translate(200 40) rotate(45) scale(360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientTransform="translate(1000 330) rotate(-45) scale(340)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#94A3B8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect width="1200" height="360" fill="url(#glowPurple)"/>
+  <rect width="1200" height="360" fill="url(#glowCyan)"/>
+
+  <!-- decorative rings -->
+  <g stroke="#94A3B8" stroke-opacity="0.10">
+    <circle cx="1010" cy="180" r="132"/>
+    <circle cx="1010" cy="180" r="176"/>
+    <circle cx="1010" cy="180" r="220"/>
+  </g>
+  <circle cx="1010" cy="180" r="132" stroke="url(#accent)" stroke-opacity="0.28"/>
+  <circle cx="1010" cy="48" r="6" fill="#38BDF8"/>
+  <circle cx="846" cy="180" r="4" fill="#A78BFA"/>
+
+  <!-- availability pill -->
+  <g>
+    <rect x="64" y="54" width="268" height="34" rx="17" fill="url(#pill)" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <circle cx="86" cy="71" r="5" fill="#34D399"/>
+    <circle cx="86" cy="71" r="5" fill="#34D399" opacity="0.5" filter="url(#soft)"/>
+    <text x="102" y="76" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="13" font-weight="600" letter-spacing="0.6" fill="#C7D2FE">AVAILABLE FOR OPPORTUNITIES</text>
+  </g>
+
+  <!-- name -->
+  <text x="64" y="152" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="58" font-weight="700" letter-spacing="-1.2" fill="#F8FAFC">Sakthy <tspan fill="url(#accent)">Sabarish S</tspan></text>
+
+  <!-- role -->
+  <text x="66" y="196" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="21" font-weight="500" fill="#CBD5E1">Software Engineer &#183; Full Stack Web Developer</text>
+
+  <!-- tagline -->
+  <text x="66" y="228" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="14.5" fill="#94A3B8">Building responsive, modern and scalable web applications with high-performance code.</text>
+
+  <!-- gradient underline -->
+  <rect x="64" y="250" width="132" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- stack chips -->
+  <g font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="13" font-weight="600">
+    <rect x="64" y="278" width="92" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="80" y="298" fill="#A78BFA">React.js</text>
+    <rect x="164" y="278" width="102" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="180" y="298" fill="#38BDF8">Node.js</text>
+    <rect x="274" y="278" width="70" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="290" y="298" fill="#A78BFA">Java</text>
+    <rect x="352" y="278" width="88" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="368" y="298" fill="#38BDF8">Python</text>
+    <rect x="448" y="278" width="74" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="464" y="298" fill="#A78BFA">SQL</text>
+  </g>
+
+  <!-- terminal card -->
+  <g>
+    <rect x="720" y="70" width="416" height="220" rx="18" fill="#0F172A" fill-opacity="0.85" stroke="url(#cardStroke)"/>
+    <line x1="720" y1="112" x2="1136" y2="112" stroke="#94A3B8" stroke-opacity="0.14"/>
+    <circle cx="746" cy="91" r="5.5" fill="#F87171"/>
+    <circle cx="766" cy="91" r="5.5" fill="#FBBF24"/>
+    <circle cx="786" cy="91" r="5.5" fill="#34D399"/>
+    <text x="1108" y="96" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#64748B">developer.js</text>
+
+    <g>
+      <rect x="748" y="136" width="104" height="8" rx="4" fill="#A78BFA" fill-opacity="0.9"/>
+      <rect x="862" y="136" width="70" height="8" rx="4" fill="#38BDF8" fill-opacity="0.75"/>
+      <rect x="766" y="162" width="196" height="8" rx="4" fill="#64748B" fill-opacity="0.65"/>
+      <rect x="766" y="188" width="132" height="8" rx="4" fill="#38BDF8" fill-opacity="0.6"/>
+      <rect x="766" y="214" width="172" height="8" rx="4" fill="#A78BFA" fill-opacity="0.5"/>
+      <rect x="748" y="240" width="110" height="8" rx="4" fill="#64748B" fill-opacity="0.55"/>
+      <rect x="868" y="238" width="11" height="12" rx="2" fill="#38BDF8"/>
+    </g>
+
+    <text x="1080" y="264" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="42" font-weight="700" fill="#A78BFA" fill-opacity="0.10">&lt;/&gt;</text>
+  </g>
+</svg>
