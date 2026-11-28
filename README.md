@@ -40,7 +40,7 @@
 <tr>
 <td width="58%" valign="top">
 
-### Hey, I'm Sakthy 👨‍💻
+### Hey, I'm Sabari 👨‍💻
 
 I'm a **Full Stack Web Developer** and **Software Engineer** from 🇮🇳 India who loves turning ideas into fast, accessible and delightful web experiences. I work across the stack — from pixel-perfect React interfaces to REST APIs, databases and backend logic.
 
