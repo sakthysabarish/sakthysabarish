@@ -241,9 +241,9 @@ Intensive training in HTML5, CSS3, JavaScript ES6+, React, Node.js, REST APIs an
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakthysabarish/sakthysabarishsh/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakthysabarish/sakthysabarishsh/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/sakthysabarish/sakthysabarishsh/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakthysabarish/sakthysabarish/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakthysabarish/sakthysabarish/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/sakthysabarish/sakthysabarish/output/github-snake.svg" width="100%" />
 </picture>
 
 </div>
